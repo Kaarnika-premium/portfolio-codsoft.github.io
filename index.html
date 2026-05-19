@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kaarnika Racheal S</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f9f9f9;
+  color: #222;
+  font-size: 15px;
+}
+
+/* NAV */
+header {
+  background: #fff;
+  border-bottom: 2px solid #2a9d8f;
+  padding: 14px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 99;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: 700;
+  color: #2a9d8f;
+  letter-spacing: 2px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  margin-left: 28px;
+  font-size: 14px;
+}
+nav a:hover { color: #2a9d8f; }
+
+/* HERO */
+.hero {
+  background: #fff;
+  padding: 60px 7%;
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  border-bottom: 1px solid #eee;
+  flex-wrap: wrap;
+}
+
+.hero-left { flex: 1; min-width: 260px; }
+
+.hero-left h1 {
+  font-size: 36px;
+  font-weight: 700;
+  color: #111;
+  line-height: 1.25;
+  margin-bottom: 10px;
+}
+
+.hero-left h1 span { color: #2a9d8f; }
+
+.hero-left .role {
+  font-size: 15px;
+  color: #666;
+  margin-bottom: 16px;
+  font-weight: 500;
+}
+
+.hero-left p {
+  color: #555;
+  line-height: 1.8;
+  margin-bottom: 26px;
+  max-width: 460px;
+}
+
+.btn {
+  display: inline-block;
+  background: #2a9d8f;
+  color: #fff;
+  padding: 11px 26px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+  margin-right: 10px;
+}
+.btn:hover { background: #21867a; }
+
+.btn-plain {
+  display: inline-block;
+  color: #2a9d8f;
+  border: 1.5px solid #2a9d8f;
+  padding: 10px 24px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+}
+.btn-plain:hover { background: #e0f5f3; }
+
+.hero-right {
+  background: #e0f5f3;
+  border-radius: 10px;
+  padding: 32px 28px;
+  text-align: center;
+  min-width: 200px;
+}
+
+.avatar {
+  width: 80px;
+  height: 80px;
+  background: #2a9d8f;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  font-weight: 700;
+  color: #fff;
+  margin: 0 auto 14px;
+}
+
+.hero-right h3 { font-size: 15px; font-weight: 600; margin-bottom: 4px; }
+.hero-right p { font-size: 13px; color: #666; }
+
+/* SECTIONS */
+section { padding: 52px 7%; }
+section:nth-child(odd) { background: #fff; }
+section:nth-child(even) { background: #f9f9f9; }
+
+h2 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 6px;
+}
+
+.underline {
+  width: 40px;
+  height: 3px;
+  background: #2a9d8f;
+  margin-bottom: 28px;
+}
+
+/* ABOUT */
+.about-text {
+  max-width: 680px;
+  color: #555;
+  line-height: 1.85;
+  font-size: 15px;
+}
+
+/* EDUCATION */
+.edu-item {
+  border-left: 3px solid #2a9d8f;
+  padding-left: 20px;
+  margin-bottom: 24px;
+}
+.edu-item span {
+  font-size: 13px;
+  color: #2a9d8f;
+  font-weight: 600;
+}
+.edu-item h4 { font-size: 16px; font-weight: 600; margin: 3px 0; }
+.edu-item p { font-size: 14px; color: #666; line-height: 1.6; }
+
+/* SKILLS */
+.skills-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.skill-tag {
+  background: #fff;
+  border: 1.5px solid #ddd;
+  border-radius: 4px;
+  padding: 8px 18px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+}
+.skill-tag:hover { border-color: #2a9d8f; color: #2a9d8f; }
+
+/* PROJECTS */
+.project {
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  border-left: 3px solid #2a9d8f;
+  border-radius: 4px;
+  margin-bottom: 10px;
+}
+.project-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+  cursor: pointer;
+  user-select: none;
+}
+.project-header:hover { background: #f0faf9; }
+.project-left .tag {
+  font-size: 11px;
+  font-weight: 700;
+  color: #2a9d8f;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  display: block;
+  margin-bottom: 4px;
+}
+.project-left h3 { font-size: 15px; font-weight: 600; color: #111; }
+.arrow {
+  font-size: 20px;
+  color: #2a9d8f;
+  font-weight: 700;
+  transition: transform 0.3s;
+  margin-left: 12px;
+}
+.arrow.open { transform: rotate(180deg); }
+.project-body {
+  display: none;
+  padding: 14px 20px 18px 20px;
+  font-size: 14px;
+  color: #666;
+  line-height: 1.75;
+  border-top: 1px solid #f0f0f0;
+}
+.project-body.open { display: block; }
+
+/* CONTACT */
+.contact-wrap { max-width: 500px; }
+
+.contact-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 0;
+  border-bottom: 1px solid #eee;
+  font-size: 15px;
+}
+.contact-row .lbl { color: #999; font-size: 13px; width: 60px; }
+.contact-row a { color: #222; text-decoration: none; font-weight: 500; }
+.contact-row a:hover { color: #2a9d8f; }
+
+.btn-group { margin-top: 24px; display: flex; gap: 12px; flex-wrap: wrap; }
+
+/* FOOTER */
+footer {
+  background: #111;
+  color: #aaa;
+  text-align: center;
+  padding: 20px;
+  font-size: 13px;
+}
+footer span { color: #2a9d8f; }
+
+@media (max-width: 700px) {
+  .hero { flex-direction: column; }
+  header { flex-direction: column; gap: 10px; }
+  .hero-left h1 { font-size: 28px; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <svg width="180" height="44" viewBox="0 0 180 44" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="22" cy="22" r="22" fill="#2a9d8f"/>
+      <text x="22" y="28" text-anchor="middle" font-family="Poppins,sans-serif" font-weight="700" font-size="16" fill="#ffffff">KR</text>
+      <text x="54" y="29" font-family="Poppins,sans-serif" font-weight="700" font-size="18" fill="#2a9d8f" letter-spacing="2">KAARNIKA</text>
+    </svg>
+  </div>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-left">
+    <h1>Hi, I'm <span>Kaarnika Racheal S</span></h1>
+    <p class="role">BE Mechatronics Student · 2025–2029</p>
+    <p>Passionate about web development, technology and innovation. I enjoy building websites and picking up new digital skills every day.</p>
+    <a href="#projects" class="btn">View Projects</a>
+    <a href="resume.pdf" download class="btn-plain">Download Resume</a>
+  </div>
+  <div class="hero-right">
+    <div class="avatar">KR</div>
+    <h3>Kaarnika Racheal S</h3>
+    <p>Beginner Web Developer</p>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <h2>About Me</h2>
+  <div class="underline"></div>
+  <p class="about-text">I am a quick learner, adaptable, and motivated to apply my technical skills while gaining hands-on professional experience. I enjoy teamwork, solving problems, and creating user-friendly websites with clean design. My Mechatronics background gives me a mix of engineering thinking and digital creativity.</p>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <h2>Education</h2>
+  <div class="underline"></div>
+  <div class="edu-item">
+    <span>2025 – 2029</span>
+    <h4>BE Mechatronics Engineering</h4>
+    <p>Studying automation, robotics, and digital systems. Also learning web development on the side.</p>
+  </div>
+  <div class="edu-item">
+    <span>2023 – 2025</span>
+    <h4>Higher Secondary (Class XII)</h4>
+    <p>Strong foundation in Mathematics, Physics, and Biology.</p>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="underline"></div>
+  <div class="skills-wrap">
+    <span class="skill-tag">HTML5</span>
+    <span class="skill-tag">C++</span>
+    <span class="skill-tag">JavaScript</span>
+    <span class="skill-tag">Responsive Design</span>
+    <span class="skill-tag">Communication</span>
+    <span class="skill-tag">Presentation</span>
+    <span class="skill-tag">Problem Solving</span>
+    <span class="skill-tag">Teamwork</span>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="underline"></div>
+  <div class="projects-list">
+
+    <div class="project">
+      <div class="project-header" onclick="toggle(this)">
+        <div class="project-left">
+          <span class="tag">Research</span>
+          <h3>Nanobot Presentation</h3>
+        </div>
+        <span class="arrow">&#8964;</span>
+      </div>
+      <div class="project-body">
+        I made a presentation about nanobots. Nanobots are tiny robots that are so small you cannot see them. They can go inside the human body and help doctors treat diseases like cancer. I explained how they work and why they are useful in the future.
+      </div>
+    </div>
+
+    <div class="project">
+      <div class="project-header" onclick="toggle(this)">
+        <div class="project-left">
+          <span class="tag">Research Paper</span>
+          <h3>Soft Robotics</h3>
+        </div>
+        <span class="arrow">&#8964;</span>
+      </div>
+      <div class="project-body">
+        I wrote a paper about soft robots. Soft robots are not made of hard metal — they are made of soft materials like rubber. They are safer to use near people. I wrote about how they are made, how they move, and where they are used, like in hospitals and factories.
+      </div>
+    </div>
+
+    <div class="project">
+      <div class="project-header" onclick="toggle(this)">
+        <div class="project-left">
+          <span class="tag">Web Dev</span>
+          <h3>Portfolio Website</h3>
+        </div>
+        <span class="arrow">&#8964;</span>
+      </div>
+      <div class="project-body">
+        I built this website using HTML and CSS. It shows who I am, what I have learned, and what I have done. This is the first full website I made on my own. I am happy with how it turned out!
+      </div>
+    </div>
+
+    <div class="project">
+      <div class="project-header" onclick="toggle(this)">
+        <div class="project-left">
+          <span class="tag">Web Dev</span>
+          <h3>Responsive Layouts</h3>
+        </div>
+        <span class="arrow">&#8964;</span>
+      </div>
+      <div class="project-body">
+        I learned how to make websites that look good on all screen sizes — phones, tablets, and computers. I used something called media queries in CSS to do this. I tested my work on different screen sizes to make sure it looked right.
+      </div>
+    </div>
+
+    <div class="project">
+      <div class="project-header" onclick="toggle(this)">
+        <div class="project-left">
+          <span class="tag">Design</span>
+          <h3>UI Design Concepts</h3>
+        </div>
+        <span class="arrow">&#8964;</span>
+      </div>
+      <div class="project-body">
+        I looked at many nice websites and tried to copy their style to learn. I practised using good spacing, fonts, and colours. The goal was to make pages that are easy to read and look clean.
+      </div>
+    </div>
+
+    <div class="project">
+      <div class="project-header" onclick="toggle(this)">
+        <div class="project-left">
+          <span class="tag">Coming Soon</span>
+          <h3>Future Projects</h3>
+        </div>
+        <span class="arrow">&#8964;</span>
+      </div>
+      <div class="project-body">
+        I am planning to make small apps using JavaScript. Things like a calculator, a to-do list, and a simple quiz. I also want to mix what I learn in Mechatronics with web pages — like showing sensor data on a website.
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2>Let's Connect Here</h2>
+  <div class="underline"></div>
+  <div class="contact-wrap">
+    <div class="contact-row">
+      <span class="lbl">Email</span>
+      <a href="mailto:skaarnika@gmail.com">skaarnika@gmail.com</a>
+    </div>
+    <div class="contact-row">
+      <span class="lbl">Phone</span>
+      <a href="tel:+919842713459">+91 98427 13459</a>
+    </div>
+    <div class="contact-row">
+      <span class="lbl">LinkedIn</span>
+      <a href="https://www.linkedin.com/in/kaarnika-racheal-s-693b9837a" target="_blank">linkedin.com/in/kaarnika-racheal-s-693b9837a</a>
+    </div>
+    <div class="btn-group">
+      <a href="resume.pdf" download class="btn">Download Resume</a>
+      <a href="mailto:skaarnika@gmail.com" class="btn-plain">Send Message</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2026 <span>Kaarnika Racheal S</span>. All Rights Reserved. · Designed for Internship
+</footer>
+
+<script>
+function toggle(header) {
+  const arrow = header.querySelector('.arrow');
+  const body = header.nextElementSibling;
+  const isOpen = body.classList.contains('open');
+  // close all
+  document.querySelectorAll('.project-body').forEach(b => b.classList.remove('open'));
+  document.querySelectorAll('.arrow').forEach(a => a.classList.remove('open'));
+  if (!isOpen) {
+    body.classList.add('open');
+    arrow.classList.add('open');
+  }
+}
+</script>
+</body>
+</html>
